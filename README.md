@@ -1,2 +1,6 @@
-# class-tick-support
- ClassTick support
+# ClassTick 技术支持
+ClassTick 是一款简洁的校园课表工具，支持手动添加课程、按周查看课表、课程高亮区分和上课提醒。
+## 联系支持
+使用中遇到问题或有建议，请发邮件至：zhangpeini20060712@icloud.com
+## 隐私说明
+课程数据仅保存在本机，无需注册登录，不收集姓名、手机号等个人敏感信息。
